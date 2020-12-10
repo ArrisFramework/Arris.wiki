@@ -1,6 +1,6 @@
 Welcome to the Arris-microframework wiki!
 
-Classes:
+#### Classes:
 - [[App]]
 - [[AppLogger]]
 - [[AppRouter]]
@@ -9,7 +9,7 @@ Classes:
 - [[Hook]]
 - [[TimeStats]]
 
-# Sub-packages
+#### Sub-packages
 
 * [Arris.Toolkit.Nginx](https://github.com/KarelWintersky/Arris.Toolkit.Nginx), `composer require karelwintersky/arris.toolkit.nginx`
 * [Arris.Toolkit.Sphinx](https://github.com/KarelWintersky/Arris.Toolkit.Sphinx), `composer require karelwintersky/arris.toolkit.sphinx`
